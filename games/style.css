@@ -1,0 +1,32 @@
+/* Marchin Games / editorial catalogue. No framework or remote fonts. */
+:root{color-scheme:light;--paper:#f8f6ef;--ink:#242b26;--muted:#4f5e54;--line:#cbd0c4;--deep:#193f32;--panel:#e9ede2}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",Meiryo,system-ui,sans-serif}
+img{display:block;width:100%;height:auto}a{color:var(--deep);text-underline-offset:.22em}a:hover{text-decoration-thickness:.14em}a:focus-visible{outline:3px solid #a66b1c;outline-offset:4px}
+.wrap{max-width:72rem;padding-inline:clamp(1rem,4vw,3.5rem);margin-inline:auto}
+.skip{position:absolute;top:.5rem;left:.5rem;z-index:2;padding:.6rem .9rem;background:var(--paper);transform:translateY(-150%)}.skip:focus{transform:none}
+.top{display:flex;gap:1rem;min-height:5.2rem;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}
+.wordmark{display:flex;align-items:center;gap:.65rem;margin:0;line-height:1.2;font-size:.94rem;font-weight:760;letter-spacing:.01em}
+.mark{width:2rem;height:2rem;border-radius:50%;display:grid;place-items:center;color:white;background:var(--deep);font-family:Georgia,serif;font-weight:400}
+.lang{display:flex;gap:.3rem;align-items:center}.lang>*{display:grid;place-items:center;padding:.4rem .65rem;min-height:44px;font-size:.84rem;font-weight:650;white-space:nowrap}
+.lang [aria-current]{background:var(--panel);border-radius:999px}.lang a{text-decoration:none}.lang a:hover{text-decoration:underline}
+.hero{padding-block:clamp(2.55rem,8vw,6.25rem) clamp(2.25rem,5vw,3.6rem)}
+.kicker,.section-caption{display:block;color:var(--muted);font-size:.77rem;font-weight:720;letter-spacing:.105em;text-transform:uppercase}
+h1{margin:.65rem 0 .8rem;max-width:19ch;font-size:clamp(2.05rem,6vw,4.3rem);line-height:1.13;letter-spacing:-.045em}
+:lang(en) h1{font-family:Georgia,serif;font-weight:500;max-width:16ch}
+.intro{max-width:36rem;margin:0;font-size:clamp(.98rem,1.2vw,1.12rem);color:var(--muted)}
+.shelf{padding-bottom:clamp(2.8rem,8vw,5.2rem)}
+.shelf-heading{display:flex;justify-content:space-between;align-items:baseline;gap:.8rem;border-top:1px solid var(--line);padding-top:1.15rem;margin-bottom:1.25rem}
+.shelf h2{font-size:1.35rem;margin:0}.shelf-heading .section-caption{white-space:nowrap}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:0;padding:0;list-style:none}
+.cards>li{display:flex}.card{border:1px solid var(--line);border-radius:1.1rem;padding:clamp(1rem,2.2vw,1.55rem);background:#fcfbf7;flex:1;display:flex;flex-direction:column;min-width:0}
+.app{display:grid;grid-template-columns:3.65rem minmax(0,1fr);gap:.8rem;align-items:center}.app img{aspect-ratio:1;border-radius:.85rem;outline:1px solid #263a3925;outline-offset:-1px}
+.type{display:block;color:var(--muted);font-size:.73rem;font-weight:720;letter-spacing:.07em;margin-bottom:.1rem}
+h3{font-size:clamp(1rem,1.8vw,1.26rem);line-height:1.35;margin:0;overflow-wrap:anywhere;letter-spacing:-.01em}
+.card p{color:var(--muted);margin:.9rem 0 1.1rem;flex:1;font-size:.95rem}.links{display:flex;flex-wrap:wrap;gap:.18rem .78rem;align-items:center}
+.links a,.bottom a{display:inline-flex;min-height:44px;align-items:center;font-size:.84rem;font-weight:650}.links .store{padding:.35rem .78rem;background:var(--deep);color:#fff;border-radius:.55rem;text-decoration:none}.links .store:hover{background:#285b48;text-decoration:underline}.store span{padding-inline-start:.3rem}
+.bottom{padding-block:1.1rem 1.5rem;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:.75rem;color:var(--muted);font-size:.82rem}.bottom p{margin:0}
+@media(max-width:42rem){.cards{grid-template-columns:1fr}.app{grid-template-columns:3.45rem minmax(0,1fr)}}
+@media(max-width:22rem){.top,.bottom{flex-wrap:wrap}.shelf-heading{align-items:flex-start}.section-caption{letter-spacing:.04em}}
+.mark{width:2.25rem;height:2.25rem;border-radius:.55rem}
+.footer-links{display:flex;align-items:center;gap:.25rem 1rem;flex-wrap:wrap}
+@media(max-width:42rem){.bottom{flex-direction:column;align-items:flex-start;gap:0}}
