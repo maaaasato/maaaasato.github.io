@@ -7,6 +7,7 @@
   function updateLanguage() {
     const en = location.hash === "#en";
     page.lang = en ? "en" : "ja";
+    page.dataset.activeLanguage = page.lang;
     document.title = en ? page.dataset.titleEn : page.dataset.titleJa;
     nav.setAttribute("aria-label", en ? "Language" : "表示言語");
     for (const link of nav.querySelectorAll("[data-language]")) {
